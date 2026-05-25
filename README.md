@@ -1,55 +1,66 @@
-<h1 align="center">Hey 👋, I'm Nisal Gunawardhana</h1>
-<h3 align="center">Software Engineer | Tech Speaker | Microsoft Learn Student Ambassador | Postman Student Leader |GCE 🚩</h3>
+<h1 align="center">Hey 👋, I'm Malsha Jayadewa</h1>
+<h3 align="center">IT Undergraduate | Aspiring Full-Stack Developer | Devops Learner 🚩</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nisalgunawardhana&label=Profile%20views&color=0e75b6&style=flat" alt="nisalgunawardhana" />
-  <img src="https://img.shields.io/github/followers/nisalgunawardhana?label=Followers&style=flat&color=green" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/nisalgunawardhana?label=Total%20Stars&style=flat&color=yellow" alt="Total Stars" />
+  <img src="https://komarev.com/ghpvc/?username=malshajayadewa&label=Profile%20views&color=0e75b6&style=flat" alt="malshajayadewa" />
+  <img src="https://img.shields.io/github/followers/malshajayadewa?label=Followers&style=flat&color=green" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/malshajayadewa?label=Total%20Stars&style=flat&color=yellow" alt="Total Stars" />
 </p>
 
 <p align="center">
-  <img src="images/image.png" alt="Profile Image" style="border-radius: 15px" />
+  <img src="images/image.png" alt="Profile Image" style="border-radius: 15px; max-width: 100%;" />
 </p>
 
-I'm a **Software Engineer** and **Tech Speaker** specializing in artificial intelligence, cloud technologies, and modern web development. My journey in technology is driven by a passion for innovation and a commitment to empowering the next generation of developers.
+<p align="justify">
+I am a driven Information Technology Undergraduate and Aspiring Full-Stack Software Engineer dedicated to engineering high-performance, scalable web solutions. My technical focus centers on the MERN Stack, where I pair robust backend architecture with clean, modern UI/UX design principles to deliver intuitive, user-centric interfaces.
+</p>
 
-As a **Microsoft Learn Student Ambassador**, **Postman Student Leader**, and **GitHub Campus Expert**, I bridge the gap between cutting-edge technology and aspiring developers. My expertise spans across **AI/ML integration**, **Microsoft Azure**, and full-stack development, with particular focus on the **Model Context Protocol (MCP)** and cloud-native architectures. I work extensively with **nodejs** ,**Nestjs**,**Laravel**, **Spring Boot**, **.NET**, **React**, and **Flutter(as mobile developer)** to build scalable, enterprise-grade solutions.
+<p align="justify">
+To ensure the delivery of seamless, production-ready software, I am actively expanding my capabilities into DevOps practices, focusing on cloud infrastructure, automation pipelines, and continuous integration/continuous deployment (CI/CD).
+</p>
 
-My professional endeavors include building AI-powered applications, architecting cloud solutions on **Azure**, and developing cross-platform mobile experiences.As the Founder of **apestore.lk**, I’m building an **organic farming network and organic food store**, connecting farmers and consumers through a trusted, sustainable ecosystem.Through **Asyntax**, I transform ideas into **scalable digital solutions**, helping businesses innovate and grow with modern technology.I also maintain an active presence as a **LinkedIn Top Voice**, where I share insights on **technology trends, digital transformation, and career development**, supporting professionals in navigating the evolving tech landscape.
+<p align="justify">
+Driven by a passion for technical excellence and structured problem-solving, I am eager to transition my academic foundation into a professional development role. I am seeking opportunities to collaborate with engineering teams, contribute to impactful codebases, and drive digital innovation.
+</p>
 
-Through speaking engagements at conferences and tech meetups, I inspire developers to embrace modern technologies and API-first development practices. I'm committed to delivering innovative solutions that drive technological advancement.
+---
 
 <div align="center">
+<h2>💻 Technical Focus & Learning Roadmap</h2>
+<br/>
 <table>
 <tr>
 <td align="center" width="25%">
-<h4>💡 Mentorship</h4>
-<p>Guiding developers in AI, cloud technologies, and modern web development</p>
+<h4>🚀 Frontend Engineering</h4>
+<p>Crafting responsive, interactive UIs using React.js and modern CSS frameworks.</p>
 </td>
 <td align="center" width="25%">
-<h4>🎤 Speaking</h4>
-<p>Available for tech conferences, workshops, and community events</p>
+<h4>⚙️ Backend Development</h4>
+<p>Building secure, scalable RESTful APIs with Node.js, Express, and databases.</p>
 </td>
 <td align="center" width="25%">
-<h4>🔧 Consulting</h4>
-<p>Expertise in Microsoft technologies,development, and cloud solutions</p>
+<h4>🎨 UI/UX Design</h4>
+<p>Designing intuitive user journeys and wireframes with a user-centric approach.</p>
 </td>
 <td align="center" width="25%">
-<h4>📚 Content Creation</h4>
-<p>I create technical writing and educational content on YouTube, LinkedIn, and my blog.</p>
+<h4>♾️ DevOps & Cloud</h4>
+<p>Exploring CI/CD pipelines, containerization, and automated deployment.</p>
 </td>
 </tr>
 </table>
 </div>
 
+<br/>
 
-<p align="center"> <a href="https://twitter.com/thenisals" target="_blank"> <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="35" /> </a> &nbsp;&nbsp;&nbsp; <a href="https://linkedin.com/in/nisalgunawardhana" target="_blank"> <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" /> </a> &nbsp;&nbsp;&nbsp; <a href="https://fb.com/thenisals" target="_blank"> <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="35" /> </a> &nbsp;&nbsp;&nbsp; <a href="https://instagram.com/thenisals" target="_blank"> <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="35" /> </a> &nbsp;&nbsp;&nbsp; <a href="https://www.youtube.com/@nisalgunawardhana" target="_blank"> <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="35" /> </a> </p>
+<p align="center"> 
+  <a href="https://linkedin.com/in/malshajayadewa" target="_blank"> 
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" /> 
+  </a> 
+</p>
 
-
-
+<br/>
 
 <div align="center">
-<h3 align="center">💬 "Empowering the next generation of developers through technology, mentorship, and innovation"</h3>
-<p align="center"><strong>Open to collaborations • Speaking opportunities • Mentorship</strong></p>
-
+  <h3 align="center">💬 "Transforming logical concepts into clean, scalable, and impactful digital solutions."</h3>
+  <p align="center"><strong>Open to Internship Opportunities • Collaborations • Open Source Project Contributions</strong></p>
 </div>
